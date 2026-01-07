@@ -34,13 +34,11 @@ const nextBtn = document.getElementById('next');
 
 let currentIndex = 0;
 
-// Функция для вставки неразрывных пробелов (чтобы "81 m2" не билось)
 const formatNoBreak = (text) => text.replace(/\s/g, '\u00A0');
 
 const updateSlider = (index) => {
     const project = projects[index];
     
-    // Обновляем текст
     cityEl.innerHTML = project.city.replace('\n', '<br>');
     areaEl.innerHTML = formatNoBreak(project.area);
     timeEl.innerHTML = formatNoBreak(project.time);
