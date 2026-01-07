@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed Projects Slider</title>
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito+Sans:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="slider-section">
+        <div class="container">
+            <div class="slider-navigation-row">
+                <nav class="slider-nav">
+                    <ul class="nav-list" id="nav-list">
+                        <li class="nav-item active" data-index="0">ROSTOV-ON-DON, ADMIRAL</li>
+                        <li class="nav-item" data-index="1">SOCHI THIEVES</li>
+                        <li class="nav-item" data-index="2">ROSTOV-ON-DON PATRIOTIC</li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="slider-content">
+                <div class="slider-info">
+                    <h2 class="slider-title">
+                        COMPLETED<br>PROJECTS 
+                        <img src="img/ui/title-line.svg" alt="line" class="title-line-icon">
+                    </h2>
+                    <p class="slider-description">
+                        Only a small part of the work performed by our company is presented on the site. 
+                        For 14 years on in the construction <br> market we have made happy more than 1000 families.
+                    </p>
+                    
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <h3 class="info-label">CITY:</h3>
+                            <p id="info-city" class="info-value">Rostov-on-Don<br>LCD Admiral</p>
+                        </div>
+                        <div class="info-item">
+                            <h3 class="info-label">APARTMENT AREA:</h3>
+                            <p id="info-area" class="info-value">81 m2</p>
+                        </div>
+                        <div class="info-item">
+                            <h3 class="info-label">REPAIR TIME:</h3>
+                            <p id="info-time" class="info-value">3.5 months</p>
+                        </div>
+                        <div class="info-item">
+                            <h3 class="info-label">REPAIR COST:</h3>
+                            <p id="info-cost" class="info-value">Upon request</p>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button class="arrow prev" id="prev">
+                            <img src="img/ui/left-arrow.svg" alt="prev">
+                        </button>
+                        <div class="dots" id="dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        <button class="arrow next" id="next">
+                            <img src="img/ui/right-arrow.svg" alt="next">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="slider-image-container">
+                    <img id="slider-img" src="img/slide_images/admiral.jpg" alt="Project image">
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>
